@@ -18,6 +18,7 @@ setenv TWILIO-NUMBER [insert twilio phone number here]
 
 * Edit the environment variables for your account (user or system)
 * Add the variables listed below via **New**.
+* Restart Visual Studio.
 
 ## Twilio
 * **name**: TWILIO-SID  **value**: [insert twilio sid here]
