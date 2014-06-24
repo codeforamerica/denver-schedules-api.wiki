@@ -15,3 +15,10 @@ setenv TWILIO-NUMBER [insert twilio phone number here]
 ```
 
 # Windows
+* Edit the environment variables for your account (user or system)
+* Add the variables listed below via **New**.
+
+## Twilio
+* **name**: TWILIO-SID  **value**: [insert twilio sid here]
+* **name**: TWILIO-TOKEN  **value**: [insert twilio token here]
+* **name**: TWILIO-NUMBER **value**: [insert twilio phone number here]
