@@ -27,4 +27,6 @@ setenv TWILIO-NUMBER [insert twilio phone number here]
 
 # Travis
 Encrypt your environment variables and add them to your travis file:
-`travis encrypt MY_SECRET_ENV=super_secret --add env.matrix`
+```
+travis encrypt MY_SECRET_ENV=super_secret --add env.matrix
+```
