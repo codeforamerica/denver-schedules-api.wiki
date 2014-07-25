@@ -10,8 +10,11 @@
 * TWILIO-NUMBER
 
 ## Database
-* GEOSPATIAL-PROVIDER-NAME
+* GEOSPATIAL-PROVIDER-NAME 
+ * For postgres use `Npgsql`
 * GEOSPATIAL-CONNECTION-STRING
+ * For postgres use `Server=localhost;Port=5432;User Id=denver_schedules;Password=denver_schedules;Database=denver_schedules_development;`
+
 
 # Mac OS/Linus
 * In terminal/bash `sudo vi /etc/launchd.conf`
