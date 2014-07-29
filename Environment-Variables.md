@@ -5,14 +5,14 @@
 # Environment variables
 
 ## Twilio
-* TWILIO-SID
-* TWILIO-TOKEN
-* TWILIO-NUMBER
+* TWILIO_SID
+* TWILIO_TOKEN
+* TWILIO_NUMBER
 
 ## Database
-* GEOSPATIAL-PROVIDER-NAME 
+* GEOSPATIAL_PROVIDER_NAME 
  * For postgres use `Npgsql`
-* GEOSPATIAL-CONNECTION-STRING
+* GEOSPATIAL_CONNECTION_STRING
  * For postgres use `Server=localhost;Port=5432;User Id=denver_schedules;Password=denver_schedules;Database=denver_schedules_development;`
 
 
