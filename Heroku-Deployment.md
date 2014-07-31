@@ -15,6 +15,8 @@ In order to deploy .net to Heroku, you'll need to use a special buildpack.
 The db username/password created will not have access to create tables/roles, etc. Instead, we'll push a copy of our local db.
  * `heroku pg:push [database] HEROKU_POSTGRESQL_RED`
 
+## Follow the instructions to setup environment variables found in this wiki
+
 ## Verify
 If the following url loads data, the code and db are set up.
  * http://[your app name here].herokuapp.com/schedules/streetsweeping?longitude=-104.95474457244&latitude=39.7659901751922&accuracy=0.63
