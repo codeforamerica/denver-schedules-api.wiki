@@ -1,5 +1,6 @@
 **Prerequisites**:
 * [Twilio Account](https://www.twilio.com/try-twilio) (if using)
+* [Mandrill Account](https://mandrill.com/signup/)
 * Database
 
 # Environment variables
@@ -8,6 +9,10 @@
 * TWILIO_SID
 * TWILIO_TOKEN
 * TWILIO_NUMBER
+
+## Mandrill
+* MANDRILL_API_KEY
+* MANDRILL_FROM_EMAIL
 
 ## Database
 * GEOSPATIAL_PROVIDER_NAME 
