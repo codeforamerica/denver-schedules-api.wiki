@@ -5,6 +5,10 @@
 
 # Environment variables
 
+## Send Reminders
+* ADMIN_USERNAME
+* ADMIN_PASSWORD
+
 ## Twilio
 * TWILIO_SID
 * TWILIO_TOKEN
