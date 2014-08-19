@@ -40,7 +40,7 @@
 # Travis
 Encrypt your environment variables and add them to your travis file:
 ```
-travis encrypt [key]=[value] --add env.matrix
+travis encrypt [key]=[value] --add env.global
 ```
 
 # Heroku
