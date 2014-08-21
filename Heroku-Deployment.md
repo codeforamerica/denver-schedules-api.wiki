@@ -21,3 +21,6 @@ The db username/password created will not have access to create tables/roles, et
 ## Verify
 If the following url loads data, the code and db are set up.
  * http://[your app name here].herokuapp.com/schedules/streetsweeping?longitude=-104.95474457244&latitude=39.7659901751922&accuracy=0.63
+
+## Helpful commands
+* To run database queries `heroku pg:psql`
