@@ -10,6 +10,7 @@ In order to deploy .net to Heroku, you'll need to use a special buildpack.
  * `heroku addons:add heroku-postgresql:standard-yanari`
 1. Push code.
  * `git push production master`
+1. Create [environment vars](https://github.com/codeforamerica/denver-schedules-api/wiki/Environment-Variables).
 
 ## Database
 The db username/password created will not have access to create tables/roles, etc. Instead, we'll push a copy of our local db.
