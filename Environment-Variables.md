@@ -22,7 +22,7 @@
 * GEOSPATIAL_PROVIDER_NAME 
  * For postgres use `Npgsql`
 * GEOSPATIAL_CONNECTION_STRING
- * For postgres use `Server=localhost;Port=5432;User Id=denver_schedules;Password=denver_schedules;Database=denver_schedules_development;`
+ * For postgres use `Server=localhost;Port=5432;UserId=denver_schedules;Password=denver_schedules;Database=denver_schedules_development;`
 
 
 # Mac OS/Linus
