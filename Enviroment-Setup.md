@@ -15,6 +15,7 @@ When adding files, you may see the following: **warning: LF will be replaced by 
 
 # Windows
 **IDE**: Use [Visual Studio Express] [express]
+```bundle install Gemfile```
 
 ## Testing 
 * Tools > Extension and Updates > Online > Nunit Test Adapter
