@@ -8,6 +8,7 @@ When adding files, you may see the following: **warning: LF will be replaced by 
 
 # Mac OS/Linus
 **IDE**: Use [Xamarin Studio] [xamarin]
+
 ```bundle install Gemfile```
 
 [xamarin]: http://xamarin.com/download
